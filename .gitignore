@@ -1,0 +1,32 @@
+# Build outputs
+_build/
+*.arm.o
+
+# okp intermediate C++ output
+.lamp_cpp/
+.genie_cpp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# penflow runtime data (user-specific, not committed)
+penflow/host/corrections.jsonl
+penflow/host/model.json
+penflow/host/habits.json
+
+# Diagnostic artefacts
+diag_*.json
+diag_*.png
+orient/
+tmp_*.ps1
+tmp_*.json
+tmp_*.png
+
+# Build headers (regenerated)
+# build/rmkit.h  ← comment out this line if committing rmkit.h for offline builds
+
+# OS
+.DS_Store
+Thumbs.db
