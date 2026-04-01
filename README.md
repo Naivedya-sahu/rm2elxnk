@@ -37,7 +37,7 @@ okp --version
 
 ```bash
 # Clone repo
-git clone https://github.com/YOUR_USER/elxnk.git
+git clone https://github.com/Naivedya-sahu/elxnk.git
 cd elxnk
 
 # Build all ARM binaries (run in WSL)
