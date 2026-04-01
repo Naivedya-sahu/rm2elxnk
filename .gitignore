@@ -27,6 +27,11 @@ tmp_*.png
 # Build headers (regenerated)
 # build/rmkit.h  ← comment out this line if committing rmkit.h for offline builds
 
+# Archive, backups, and runtime logs (local only)
+archive/
+backups/
+logs/
+
 # OS
 .DS_Store
 Thumbs.db
